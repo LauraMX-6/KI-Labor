@@ -1,0 +1,16 @@
+# searxng/settings.yml – nur Abweichungen vom Standard
+use_default_settings: true
+
+general:
+  instance_name: "KI-Labor Suche"
+
+server:
+  # secret_key kommt aus SEARXNG_SECRET (Datei .env)
+  limiter: false          # private Laborinstanz, keine Drosselung
+  image_proxy: false
+
+search:
+  safe_search: 1
+  formats:
+    - html
+    - json                # Pflicht: Open WebUI fragt JSON ab

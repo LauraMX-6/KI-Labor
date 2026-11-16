@@ -1,0 +1,40 @@
+# docker-compose.yml – KI-Labor: Open WebUI + SearXNG
+# YAML: nur Leerzeichen einrücken (2 pro Ebene), keine Tabs!
+
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: open-webui
+    ports:
+      - "3000:8080"            # Browser: http://localhost:3000
+    volumes:
+      - open-webui-data:/app/backend/data
+    environment:
+      WEBUI_SECRET_KEY: ${WEBUI_SECRET_KEY}
+      ENABLE_OLLAMA_API: "false"     # Ollama erst in Anhang B
+      # Websuche (Level 2) – gilt nur beim allerersten Start,
+      # danach zählen die Werte im Adminbereich (Datenbank)
+      ENABLE_WEB_SEARCH: "true"
+      WEB_SEARCH_ENGINE: "searxng"
+      SEARXNG_QUERY_URL: "http://searxng:8080/search"
+      WEB_SEARCH_RESULT_COUNT: "3"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # für Anhang B (Linux)
+    restart: unless-stopped
+
+  searxng:
+    image: searxng/searxng:latest
+    container_name: searxng
+    ports:
+      - "8888:8080"            # Test im Browser: http://localhost:8888
+    volumes:
+      - ./searxng:/etc/searxng
+    environment:
+      SEARXNG_SECRET: ${SEARXNG_SECRET}
+      SEARXNG_BASE_URL: "http://localhost:8888/"
+      FORCE_OWNERSHIP: "false"       # Ihre Dateien bleiben Ihre
+      GRANIAN_HOST: "0.0.0.0"        # IPv4 (verhindert "os error 97")
+    restart: unless-stopped
+
+volumes:
+  open-webui-data:

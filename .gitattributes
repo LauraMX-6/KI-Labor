@@ -1,0 +1,3 @@
+# Einheitliche Zeilenenden (wichtig bei Windows)
+*.yml text eol=lf
+.env* text eol=lf

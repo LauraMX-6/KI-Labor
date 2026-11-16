@@ -1,0 +1,5 @@
+# Geheimnisse und lokaler Kram – nicht ins Repository
+.env
+*.log
+.DS_Store
+Thumbs.db
