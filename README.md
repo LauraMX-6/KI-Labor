@@ -103,13 +103,13 @@ Ergebnisse und Beobachtungen: [`docs/vergleichstest.md`](docs/vergleichstest.md)
 
 ## 5. Contributions
 
-3er-Team, deshalb entfällt Rolle D (Aufteilung laut Aufgabenstellung):
+3er-Team, deshalb entfällt Rolle D :
 
 | Rolle | Verantwortlich für | Wer |
 |---|---|---|
-| A – Plattform (+ Repository) | Docker auf dem Demo-Rechner, `docker-compose.yml`, `.env`, Open WebUI starten, LLM anbinden, GitHub-Repository anlegen und alle einladen | ‹Name› |
-| B – Suche (+ Vergleichstest) | SearXNG und `settings.yml`, JSON-Test, Websuche in Open WebUI aktivieren, Vergleichstest durchführen und dokumentieren | ‹Name› |
-| C – Skills (+ Demo-Ablauf) | Quellen-Check einrichten, eigenen Skill entwerfen, testen und ablegen, Demo-Ablauf planen und dokumentieren | ‹Name› |
+| A – Plattform (+ Repository) | Docker auf dem Demo-Rechner, `docker-compose.yml`, `.env`, Open WebUI starten, LLM anbinden, GitHub-Repository anlegen und alle einladen | ‹Laura› |
+| B – Suche (+ Vergleichstest) | SearXNG und `settings.yml`, JSON-Test, Websuche in Open WebUI aktivieren, Vergleichstest durchführen und dokumentieren | ‹Zeynab› |
+| C – Skills (+ Demo-Ablauf) | Quellen-Check einrichten, eigenen Skill entwerfen, testen und ablegen, Demo-Ablauf planen und dokumentieren | ‹Sefika› |
 
 Team: Laura Marx ([@LauraMX-6](https://github.com/LauraMX-6)), [@zeyneb-kjalb](https://github.com/zeyneb-kjalb), [@Sefika-kocabiyik](https://github.com/Sefika-kocabiyik)
 
