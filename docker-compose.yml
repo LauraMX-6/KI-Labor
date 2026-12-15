@@ -18,6 +18,8 @@ services:
       WEB_SEARCH_ENGINE: "searxng"
       SEARXNG_QUERY_URL: "http://searxng:8080/search"
       WEB_SEARCH_RESULT_COUNT: "3"
+      WEBUI_ADMIN_EMAIL: laura.m.mx1877@gmail.com
+      WEBUI_ADMIN_PASSWORD: abcde123
     extra_hosts:
       - "host.docker.internal:host-gateway"   # für Anhang B (Linux)
     restart: unless-stopped
